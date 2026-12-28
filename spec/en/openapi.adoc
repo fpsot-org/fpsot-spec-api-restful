@@ -13,6 +13,9 @@ OpenAPI is the shared format of {abbr-api} tools.
 With one complete description, anyone can generate a client, a test or a documentation page.
 
 Common generators, such as the one in Quarkus, still write version 3.1.
+SmallRye OpenAPI in Quarkus 3.40 writes `3.1.0` and cannot write 3.2.
+A Quarkus capability therefore publishes a 3.1.0 description until its stack writes 3.2.
+To confirm in the next minor: API-020 accepts the version `3.1.0` that such a generator writes.
 
 [[API-021]]
 *API-021.* A domain specification MUST publish the description of each {abbr-api} it defines, with its normative text.
@@ -68,4 +71,5 @@ The linter catches a missing field or a broken reference before a client finds i
 |0.1.0 |2026-11-04 |First version.
 |0.1.1 |2026-11-04 |Linked outside standards and added references.
 |0.2.0 |2026-11-07 |API-020: a new description should use OpenAPI 3.2; version 3.1 stays allowed while common generators still write it.
+|0.2.1 |Unreleased |A note under API-020 says that Quarkus 3.40 writes OpenAPI 3.1.0 only.
 |===

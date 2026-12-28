@@ -68,6 +68,11 @@ The paths of API-010 and API-022 then follow that base path, as in `/registry/v1
 The description MUST then give the base path in its server URL.
 Several capabilities can then run in one application without two paths colliding.
 
+For example, a description under the base path `/registry` lists the server URL `/registry` in `servers`.
+Its paths then start at `/v1`, such as `/v1/assets`.
+A generator can instead write the base path into each path and give no `servers` entry.
+Such a description does not meet this rule.
+
 An adapter that implements an outside specification, such as a GovStack building block, MAY follow that specification's paths instead.
 Its description MUST name that specification and its version.
 The capability's own {abbr-api} still follows this specification.
@@ -79,4 +84,5 @@ The capability's own {abbr-api} still follows this specification.
 |Version |Date |Change
 |0.1.0 |2026-11-04 |First version.
 |0.2.0 |2026-11-07 |New API-019: a capability may serve its API under a deployment base path, and an adapter for an outside specification may follow that specification's paths.
+|0.2.1 |Unreleased |API-019 gives an example of the `servers` entry for a base path.
 |===

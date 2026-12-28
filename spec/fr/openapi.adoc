@@ -13,6 +13,9 @@ OpenAPI est le format commun des outils d’{abbr-api}.
 Une description complète permet à n’importe qui de produire un client, un test ou une page de documentation.
 
 Des générateurs courants, comme celui de Quarkus, produisent encore la version 3.1.
+SmallRye OpenAPI dans Quarkus 3.40 produit la version `3.1.0` et ne peut pas produire la version 3.2.
+Une capacité Quarkus publie donc une description 3.1.0 jusqu’à ce que sa pile produise la version 3.2.
+À confirmer dans la prochaine version mineure : API-020 accepte la version `3.1.0` que produit un tel générateur.
 
 [[API-021]]
 *API-021.* Une spécification de domaine DOIT publier la description de chaque {abbr-api} qu’elle définit, avec son texte normatif.
@@ -68,4 +71,5 @@ L’outil repère un champ manquant ou un renvoi brisé avant qu’un client le 
 |0.1.0 |2026-11-04 |Première version.
 |0.1.1 |2026-11-04 |Liens vers les normes externes et références ajoutées.
 |0.2.0 |2026-11-07 |Exigence API-020 : une nouvelle description devrait employer OpenAPI 3.2; la version 3.1 reste permise tant que des générateurs courants la produisent.
+|0.2.1 |Non publiée |Une note sous API-020 précise que Quarkus 3.40 produit seulement OpenAPI 3.1.0.
 |===
