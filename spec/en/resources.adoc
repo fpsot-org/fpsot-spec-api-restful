@@ -84,5 +84,5 @@ The capability's own {abbr-api} still follows this specification.
 |Version |Date |Change
 |0.1.0 |2026-11-04 |First version.
 |0.2.0 |2026-11-07 |New API-019: a capability may serve its API under a deployment base path, and an adapter for an outside specification may follow that specification's paths.
-|0.2.1 |Unreleased |API-019 gives an example of the `servers` entry for a base path.
+|0.2.1 |2026-12-30 |API-019 gives an example of the `servers` entry for a base path.
 |===

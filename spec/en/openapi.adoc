@@ -76,5 +76,5 @@ The linter catches a missing field or a broken reference before a client finds i
 |0.1.0 |2026-11-04 |First version.
 |0.1.1 |2026-11-04 |Linked outside standards and added references.
 |0.2.0 |2026-11-07 |API-020: a new description should use OpenAPI 3.2; version 3.1 stays allowed while common generators still write it.
-|0.2.1 |Unreleased |A note under API-020 says that Quarkus 3.40 writes OpenAPI 3.1.0 only.
+|0.2.1 |2026-12-30 |A note under API-020 says that Quarkus 3.40 writes OpenAPI 3.1.0 only.
 |===
