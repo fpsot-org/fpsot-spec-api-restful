@@ -6,6 +6,14 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-30
+
+### Fixed
+
+- A note under API-020 says that SmallRye OpenAPI in Quarkus 3.40 writes OpenAPI 3.1.0 and cannot write 3.2. A Quarkus capability publishes 3.1.0 until its stack writes 3.2. Accepting `3.1.0` from such a generator is to confirm in the next minor.
+- API-019 gives an example of the `servers` entry for a base path, and says that a description with the base path in each path and no `servers` entry does not meet the rule.
+- No rule changes.
+
 ## [0.2.0] - 2026-11-07
 
 ### Added
@@ -45,6 +53,7 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 - Comparison data for the international baseline, Canada and Québec.
 - A how-to guide, the agent skill, `llms.txt` and the book in both languages.
 
-[Unreleased]: https://github.com/fpsot-org/fpsot-spec-api-restful/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/fpsot-org/fpsot-spec-api-restful/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/fpsot-org/fpsot-spec-api-restful/compare/v0.2.0...v0.2.1
 [0.1.1]: https://github.com/fpsot-org/fpsot-spec-api-restful/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/fpsot-org/fpsot-spec-api-restful/releases/tag/v0.1.0
